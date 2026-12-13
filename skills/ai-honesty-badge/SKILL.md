@@ -93,7 +93,7 @@ A badge labels what the person made. An `AI_POLICY.md` tells other people how mu
 
 1. Ask which they'll accept. Don't choose for them: these are rules for their contributors.
    - **No AI**: https://www.aihonestybadge.com/ai-contribution-policy/no-ai.md
-   - **AI can help**, if a person led the work and says so: https://www.aihonestybadge.com/ai-contribution-policy/ai-assisted.md
+   - **AI can help**, if they understand the work and say how they made it: https://www.aihonestybadge.com/ai-contribution-policy/ai-assisted.md
    - **Any, if labelled**: https://www.aihonestybadge.com/ai-contribution-policy/ai-generated.md
 2. Fetch that file and save its exact text as `AI_POLICY.md` in the top folder. Use `curl`, because tools that summarise pages change the wording. If you can't fetch it, send them to https://www.aihonestybadge.com/ai-contribution-policy rather than writing your own version.
 3. If there's a `CONTRIBUTING.md`, offer to link to the policy from it. The page above also has a matching pull request template.
