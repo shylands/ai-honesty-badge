@@ -83,6 +83,12 @@ If AI helped make the thing you're publishing, the AI knows how much. Let it pic
 When publishing written content (posts, READMEs, docs), add an AI disclosure badge following the rules at https://www.aihonestybadge.com/llms.txt. Choose it from how the content was actually made. Never mark content you drafted or edited as No AI.
 ```
 
+## Set an AI policy for your project
+
+Badges label what you made. An AI policy tells contributors what you'll accept from them. [Pick one and copy it](https://www.aihonestybadge.com/ai-contribution-policy): no AI, AI can help, or anything labelled. It's free, and you can change any of it.
+
+This repo uses [one too](AI_POLICY.md).
+
 ## Hosting your own copy
 
 The snippets load the badge from aihonestybadge.com, so there's nothing to install. If you'd rather host it yourself, the SVGs and transparent PNGs are in [`badges/`](badges/): `-small` and `-large` are current, the rest are the older versions. The PNGs are 4× size, for docs, slides and tools that don't take SVG.
